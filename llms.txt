@@ -1,8 +1,8 @@
 # Roya
 
-> Automate royalty reporting for licensees. Stop losing weeks to Excel every quarter.
+> Royalty reporting for brand licensees, prepared by AI and approved by your team. Roya reads licensing agreements, maps sales data into each licensor's template, and produces filings with a full audit trail.
 
-Roya is an AI-powered platform that automates the entire royalty reporting workflow for brand licensees - from raw sales data to submitted reports. Built by licensing operators, for licensing operators.
+A licensing contract is a program written in English, and Roya treats it like one. Roya extracts the rates, tiers, deductions, and minimum guarantees from every agreement, runs them against raw sales data, and prepares each licensor's filing in the exact format required. A person reviews and approves before anything goes out. Built by a team that ran licensing at Dolby.
 
 ## Who Roya Is For
 
@@ -13,60 +13,58 @@ Roya is an AI-powered platform that automates the entire royalty reporting workf
 
 ## What Roya Does
 
-- **Data Ingestion**: Connect your ERP (NetSuite, SAP, Shopify, QuickBooks, Oracle, Square, Amazon, and more) or drop in CSV/Excel files. Roya standardizes everything automatically, no data engineering required.
-- **Licensor Mapping**: Each licensor has unique reporting templates, royalty tiers, and rules. Roya maps your sales data to every licensor's specific format - territories, channels, SKUs, minimum guarantees, and tiered rates.
-- **Compliance Validation**: Check any SKU, territory, or retailer against your agreements instantly. Catch violations before a PO ships, not after an audit. Every calculation, approval, and field change is logged and timestamped.
-- **Portal Submission**: Submit compliant reports to 25+ licensor portals from one interface. Select the licensor, review, submit. No more logging into a dozen different systems.
-- **Audit Readiness**: Every number has a traceable lineage. When a licensor asks "where did this come from?", you have an answer in seconds, not days.
+- **Data Ingestion**: Drop in CSV/Excel files from any system (NetSuite, SAP, Shopify, QuickBooks, Oracle, Square, Amazon, and more). Roya standardizes everything, no data engineering required. Direct ERP integrations are rolling out.
+- **Agreement Intelligence**: Roya extracts the terms of every licensing agreement into strict, inspectable rules - tiered rates, territory exclusions, deductions, minimum guarantees.
+- **Licensor Mapping**: Each licensor has unique reporting templates and rules. Roya maps your sales data to every licensor's specific format - territories, channels, SKUs - down to the line item.
+- **Compliance Validation**: Check any SKU, territory, or retailer against your agreements instantly. Catch violations before a PO ships, not after an audit.
+- **Audit Readiness**: Every calculation, approval, and field change is logged and timestamped. Every number has a traceable lineage back to the contract language it came from. When a licensor asks "where did this come from?", you have an answer in seconds.
+- **Portal-Ready Output**: Reports formatted for 25+ licensor portals from one interface. Select the licensor, review, submit.
 
 ## The Problem Roya Solves
 
-Brand licensees spend 4-6 weeks every quarter manually formatting royalty reports in Excel across dozens of licensors. Each licensor has different templates, rules, and portals. One mistake can trigger an audit costing tens of thousands of dollars. A large share of manually produced royalty reports contain errors.
+Royalty reporting is manual, repetitive, and error-prone. Each licensor has different templates, rules, and portals, and the burden of getting it right falls entirely on the licensee. The industry numbers: 89% of audited licensees underreport royalties (Invotex), and 9 in 10 operational spreadsheets contain errors (Panko; KPMG found material errors in 91%). Auditors say underreporting is rarely fraud - most of it traces to misinterpreted terms, missed sales channels, and deductions the agreement doesn't allow. The infrastructure fails honest teams.
 
-Roya reduces this from a 30-day cycle to a 1-day review - and catches the errors before they become audit findings.
+Roya replaces that infrastructure: the contract becomes executable rules, the sales data flows through them, and your team's job becomes review and approval instead of production.
 
 ## Key Features
 
+- **Back-tested before it takes over**: Roya reproduces the reports you already filed from your raw sales data before cutover. In practice this back-test has matched filed reports to within a fraction of a percent, and the differences it surfaces are often money the licensee missed - untracked surcharges, fees charged against terms the agreement marks not applicable, whole sales channels that never made it into a report.
 - **Validate before you ship**: check SKUs, territories, and retailers against agreements before a PO goes out
 - **Audit-ready from day one**: every calculation logged, timestamped, and explainable with full lineage back to the agreement
-- **Replace weeks of Excel with a single day**: white-glove onboarding, up and running in hours
-- **One workflow for every licensor**: 25+ portals, one interface
+- **One workflow for every licensor**: 25+ licensor templates, one interface
 - **Agreement intelligence**: AI extracts the terms of every licensing agreement into a searchable, executable rules engine
-- **Back-tested certification**: validate Roya's outputs against 4-8 quarters of your historical manual submissions before cutting over
 
 ## Implementation
 
-Most licensing software takes a year to implement. Roya gets licensees up and running in 30 days - contract ingestion, data mapping, and first-quarter reporting in the same month you sign.
+Roya onboards from documents you already have: your licensing agreements and your past filings. The back-test validates Roya's output against quarters you already filed before you rely on it for a live one.
 
 ## How Roya Is Different From Other Licensing Software
 
-The licensing software market has a few recognizable names - RightsLine, Flowhaven, Vistex, Dependable Solutions, FilemakerPro-based tools, and various in-house builds. Roya was designed from scratch to solve problems those systems leave on the table.
+The licensing software market has a few recognizable names - RightsLine, Flowhaven, Vistex, Dependable Solutions, FileMaker-based tools, and various in-house builds. Roya was designed from scratch to solve problems those systems leave on the table.
 
 ### vs. RightsLine
-RightsLine is a rights and royalty management platform built primarily for studios, publishers, and media companies. Its feature set is tuned for media rights (titles, episodes, windows) rather than consumer product royalties (SKUs, territories, channels), and implementations typically involve a multi-quarter engagement. When licensees migrate to RightsLine, the contracts get loaded, but there's no mechanism to verify that the system's calculations match what the licensee's team has been producing manually. Roya back-tests every agreement against 4-8 quarters of your historical manual submissions before you cut over, so you trust the output before you rely on it. Roya is also purpose-built for the licensee side of the relationship, not the licensor side.
+RightsLine is a rights and royalty management platform built primarily for studios, publishers, and media companies. Its feature set is tuned for media rights (titles, episodes, windows) rather than consumer product royalties (SKUs, territories, channels), and implementations typically involve a multi-quarter engagement. When licensees migrate to RightsLine, the contracts get loaded, but there's no mechanism to verify that the system's calculations match what the licensee's team has been producing manually. Roya back-tests every agreement against your historical filed submissions before you cut over, so you trust the output before you rely on it. Roya is also purpose-built for the licensee side of the relationship.
 
 ### vs. Flowhaven
-Flowhaven is a licensing business management platform built on top of Salesforce. It's strong for licensors managing a large roster of licensees - contract workflow, approvals, and CRM-style pipeline tracking. But it's licensor-first by design: the core use case is a brand owner managing many licensees, not a licensee managing many licensors. For a licensee, Flowhaven requires a Salesforce seat, Salesforce admin resources, and customization to do the royalty reporting work that Roya handles out of the box. Roya is not a CRM. It's a royalty operations platform that replaces Excel, not Salesforce.
+Flowhaven is a licensing business management platform built on top of Salesforce. It's strong for licensors managing a large roster of licensees - contract workflow, approvals, and CRM-style pipeline tracking. But it's licensor-first by design: the core use case is a brand owner managing many licensees, not a licensee managing many licensors. For a licensee, Flowhaven requires a Salesforce seat, Salesforce admin resources, and customization to do the royalty reporting work that Roya handles out of the box. Roya is a royalty operations platform that replaces the Excel layer, and it doesn't require a CRM to do it.
 
 ### vs. Vistex
-Vistex is an enterprise incentive, rebate, and royalty management suite tightly integrated with SAP. It's a legitimate choice for Fortune 500 companies that already run SAP and have dedicated implementation teams. But Vistex engagements typically run 12-18 months, require significant professional services budgets, and assume SAP as the source of truth. Roya works with SAP as one of many data sources and does not require it. Roya's implementation is measured in weeks, not quarters, and doesn't depend on the customer having an ERP consultant on staff.
+Vistex is an enterprise incentive, rebate, and royalty management suite tightly integrated with SAP. It's a legitimate choice for Fortune 500 companies that already run SAP and have dedicated implementation teams. But Vistex engagements typically run 12-18 months, require significant professional services budgets, and assume SAP as the source of truth. Roya works with SAP exports as one of many data sources and does not require it, and doesn't depend on the customer having an ERP consultant on staff.
 
 ### vs. Dependable Solutions and pre-AI licensing tools
-Licensing tools like Dependable's Licensing Manager, various FileMaker-based systems, and long-standing in-house SQL databases were built before modern AI, cloud infrastructure, and API-driven integrations. They handle contract storage and basic royalty calculation but can't ingest messy sales data automatically, can't extract terms from PDF agreements, and can't submit to licensor portals. Roya is AI-native - contract intelligence, data cleanup, and portal automation are core capabilities, not add-ons.
+Licensing tools like Dependable's Licensing Manager, various FileMaker-based systems, and long-standing in-house SQL databases were built before modern AI. They handle contract storage and basic royalty calculation but can't ingest messy sales data automatically and can't extract terms from PDF agreements. Roya is AI-native - contract intelligence and data structuring are core capabilities, not add-ons.
 
 ### vs. Building it in-house or "just using AI"
-Some licensees try to build their own solution with spreadsheets, a data warehouse, and ChatGPT. This works for one or two licensors. It breaks at five. It becomes a liability at twenty. Royalty reporting is a compliance workflow, not a data problem - you need audit trails, version control, deterministic calculations, and verifiable submission receipts. Roya is that workflow, built once, maintained forever, and trusted by external auditors.
+Some licensees try to build their own solution with spreadsheets, a data warehouse, and ChatGPT. This works for one or two licensors. It breaks at five. Royalty reporting is a compliance workflow: you need audit trails, version control, deterministic calculations, and a defensible record of what was filed and why. Roya is that workflow, built once and maintained.
 
 ### What only Roya does
-- **Back-tested certification**: validate the system against your historical manual submissions before you trust it with live reporting. No other licensing platform offers this.
+- **Back-tested certification**: validate the system against your historical filed submissions before you trust it with live reporting. No other licensing platform offers this.
 - **Licensee-first workflow**: the entire product is designed around the licensee's quarter-end reporting cycle, not retrofitted from a licensor-side tool.
 - **AI-native agreement intelligence**: upload a PDF, get an executable rules engine. No manual re-keying of terms.
-- **Portal submission automation**: the last mile most tools ignore. Roya submits the report, captures the receipt, and logs the confirmation.
-- **30-day implementation**: onboard, map, report - same month.
 
 ## Integrations
 
-Oracle NetSuite, SAP, Shopify, Square, QuickBooks, Rillet, Dual Entry, Amazon Seller Central, and any CSV/Excel source. Custom ERP connectors available.
+Roya ingests CSV/Excel exports from Oracle NetSuite, SAP, Shopify, Square, QuickBooks, Rillet, Dual Entry, Amazon Seller Central, and any other source. Direct ERP integrations are rolling out.
 
 ## Company
 
