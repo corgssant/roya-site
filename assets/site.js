@@ -19,20 +19,14 @@
       event.preventDefault();
       var data = new FormData(form);
       var email = String(data.get("email") || "").trim();
-      var company = String(data.get("company") || "").trim();
-      var side = String(data.get("side") || "");
-      var message = validateQuote(email, company, side);
+      var message = validateQuote(email);
       if (message) {
         error.textContent = message;
         return;
       }
       error.textContent = "";
       try {
-        sessionStorage.setItem("roya-quote", JSON.stringify({
-          email: email,
-          company: company,
-          side: side
-        }));
+        sessionStorage.setItem("roya-quote", JSON.stringify({ email: email }));
       } catch (err) {
         /* Storage can be blocked. The calendar still opens. */
       }
@@ -47,13 +41,11 @@
 
   if (document.body.dataset.chat === "on") mountChat();
 
-  function validateQuote(email, company, side) {
+  function validateQuote(email) {
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return "Enter a work email.";
     var domain = email.split("@")[1].toLowerCase();
     var free = ["gmail.com", "googlemail.com", "yahoo.com", "hotmail.com", "outlook.com", "live.com", "icloud.com", "aol.com", "proton.me", "protonmail.com", "gmx.com", "mail.com"];
     if (free.indexOf(domain) !== -1) return "Use your work email.";
-    if (!company) return "Add your company.";
-    if (side !== "licensee" && side !== "licensor") return "Tell us whether you are a licensee or a licensor.";
     return "";
   }
 
@@ -62,14 +54,14 @@
     root.className = "chat";
     root.innerHTML =
       '<div class="chat-panel" id="chat-panel" hidden role="dialog" aria-label="Roya chat">' +
-        '<div class="chat-head"><div><strong>Roya</strong><span>Product, security, and a time with Vlad</span></div>' +
-        '<button class="chat-close" type="button">Close</button></div>' +
+        '<div class="chat-head"><strong>Roya</strong><button class="chat-close" type="button" aria-label="Close chat">Close</button></div>' +
+        '<p class="chat-hello">Ask anything about Roya, or book time with Vlad.</p>' +
+        '<a class="chat-schedule" href="' + CAL + '">Schedule a meeting</a>' +
         '<div class="chat-log" role="log" aria-live="polite"></div>' +
         '<div class="chat-suggestions"></div>' +
         '<form class="chat-form"><label class="sr-only" for="chat-input">Your question</label>' +
-        '<input id="chat-input" name="message" autocomplete="off" placeholder="Ask a question">' +
+        '<input id="chat-input" name="message" autocomplete="off" placeholder="Ask me how Roya works">' +
         '<button type="submit">Send</button></form>' +
-        '<div class="chat-book-wrap"><a class="btn chat-book" href="' + CAL + '">Book a time with Vlad</a></div>' +
       '</div>' +
       '<button class="chat-launcher" type="button" aria-expanded="false" aria-controls="chat-panel">' +
         '<span class="sr-only">Open chat</span>' +
@@ -167,7 +159,6 @@
       ask(text);
     });
 
-    add("I can help with how Roya works for licensees and licensors, security, and booking a time with Vlad. Are you looking at Roya as a licensee or as a licensor?", "bot");
     suggest([
       { label: "Licensee", onClick: function () { choose("licensee"); } },
       { label: "Licensor", onClick: function () { choose("licensor"); } }
@@ -221,7 +212,7 @@
         return "Yes. Tiered and per-SKU rates, rebates, amendments, and side letters are captured. Anything unusual is settled with your team before the first report. Minimums, advances, and expirations can be flagged early.";
       }
       if (/book|calendar|demo with vlad|talk to vlad/.test(text)) {
-        return "Pick a time with Vlad. The calendar will ask for your name and email. Use the booking link at the bottom of this chat.";
+        return "Pick a time with Vlad. The calendar will ask for your name and email. Use Schedule a meeting.";
       }
       if (/how fast|get started|24 hour|onboard|workspace/.test(text)) {
         return side === "licensor"

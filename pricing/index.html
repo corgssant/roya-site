@@ -27,7 +27,7 @@
     <link rel="icon" type="image/png" sizes="16x16" href="/assets/favicon-16.png?v=20260621">
     <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=20260621">
     <link rel="manifest" href="/site.webmanifest">
-    <meta name="theme-color" content="#fcfaf6">
+    <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://royaengine.com/pricing/">
     <link rel="describedby" href="https://royaengine.com/llms.txt">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,92 +58,69 @@
 </header>
 
 <main id="main">
-    <section class="hero">
-        <div class="container quote-grid">
-            <div>
-                <p class="eyebrow">Pricing</p>
-                <h1>Get Roya pricing.</h1>
-                <p class="lede">An annual platform fee, based on your licensed sales, not on how many agreements, licensors, or reports you have. Leave your work email and pick a time with Vlad.</p>
-                <p class="fine">There is no public price list. Start for free with one license. Licensor programs start with one agreement.</p>
-            </div>
-            <div>
-            <form id="quote-form" class="quote-form" novalidate>
-                <label class="field">
-                    <span>What's your work email?</span>
-                    <input id="work-email" name="email" type="email" autocomplete="email" required placeholder="you@company.com">
-                </label>
-                <label class="field">
-                    <span>Company</span>
-                    <input id="company" name="company" type="text" autocomplete="organization" required>
-                </label>
-                <fieldset class="choice">
-                    <legend>I am looking at Roya as</legend>
-                    <div>
-                        <label><input type="radio" name="side" value="licensee" required> Licensee</label>
-                        <label><input type="radio" name="side" value="licensor"> Licensor</label>
-                    </div>
-                </fieldset>
-                <p class="form-error" id="quote-error" role="alert"></p>
-                <button class="btn" type="submit">Get a quote</button>
-            </form>
-            <div id="quote-thanks" class="quote-thanks" hidden>
-                <p class="eyebrow">Next</p>
-                <h2>Pick a time with Vlad.</h2>
-                <p class="lede">We have <span data-email></span>. Choose a time. If the calendar asks for your email again, use that work address.</p>
-                <a class="btn" href="https://calendar.app.google/Ambc848f9N7fUHzFA">Open Vlad's calendar</a>
-            </div>
+    <section class="price-hero">
+        <h1>Get Roya pricing</h1>
+        <p class="sub">Get in touch with our team for a custom quote based on your licensed sales.</p>
+        <form id="quote-form" class="pill-form" novalidate>
+            <label class="sr-only" for="work-email">What's your work email?</label>
+            <input id="work-email" name="email" type="email" autocomplete="email" required placeholder="What's your work email?">
+            <button type="submit">Request Pricing</button>
+        </form>
+        <p class="form-error" id="quote-error" role="alert"></p>
+        <div id="quote-thanks" class="price-thanks" hidden>
+            <p>We have <span data-email></span>. Choose a time with Vlad.</p>
+            <p style="margin-top:14px"><a class="btn" href="https://calendar.app.google/Ambc848f9N7fUHzFA">Pick a time with Vlad</a></p>
+        </div>
+        <p class="price-note">Start for free with one license. There is no public price list.</p>
+    </section>
+
+    <section class="included-dark">
+        <div class="container">
+            <h2>What's included</h2>
+            <div class="bento">
+                <article>
+                    <h3>Royalty Reporting</h3>
+                    <ul>
+                        <li>Reports in each licensor's format</li>
+                        <li>Royalty calculation from your sales data</li>
+                        <li>Portal submission, once you approve</li>
+                        <li>Minimum-guarantee and advance tracking</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Agreement Intelligence</h3>
+                    <ul>
+                        <li>Rates, tiers, amendments, and side letters</li>
+                        <li>Every number traced to the clause</li>
+                        <li>Deadlines and guarantees in one place</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Compliance and Approvals</h3>
+                    <ul>
+                        <li>Product, channel, and territory checks</li>
+                        <li>Approval stays with your team</li>
+                        <li>Timestamped audit trail and workpapers</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Onboarding and Support</h3>
+                    <ul>
+                        <li>Hands-on onboarding from the founders</li>
+                        <li>24 hours to a live workspace</li>
+                        <li>Files, CSV, and live connections where they exist</li>
+                        <li>Standard product updates</li>
+                    </ul>
+                </article>
             </div>
         </div>
     </section>
 
-    <section class="section">
+    <section class="enterprise">
         <div class="container">
-            <p class="eyebrow">How pricing works</p>
-            <h2>One fee. It does not grow with the paperwork.</h2>
-            <div class="points">
-                <article>
-                    <h3>Set from trailing licensed sales.</h3>
-                    <p>One bundled platform fee. The quote follows the size of the licensed business.</p>
-                </article>
-                <article>
-                    <h3>Agreements, licensors, users, and portals are included.</h3>
-                    <p>The fee does not go up when you add agreements, licensors, users, or portals.</p>
-                </article>
-                <article>
-                    <h3>Licensees and licensors are quoted on their own.</h3>
-                    <p>Licensee plans use that structure. Licensor programs are quoted separately. Both are a conversation with Vlad, not a rate card.</p>
-                </article>
-            </div>
-        </div>
-    </section>
-
-    <section class="section">
-        <div class="container">
-            <p class="eyebrow">Included</p>
-            <h2>One bundle. Not a module menu.</h2>
-            <ul class="included">
-                <li>Agreements, licensors, and users, including licensor guests</li>
-                <li>Royalty calculation and licensor-template reports</li>
-                <li>Minimum-guarantee and advance tracking</li>
-                <li>Audit trail and audit-ready workpapers</li>
-                <li>Portal submission, once you approve</li>
-                <li>Data connections: ERP, files, CSV, marketplace and channel feeds</li>
-                <li>Compliance and product-rights checks</li>
-                <li>Hands-on onboarding and support from the founders</li>
-                <li>Standard product updates</li>
-            </ul>
-        </div>
-    </section>
-
-    <section class="section close">
-        <div class="container">
-            <p class="eyebrow">Enterprise</p>
-            <h2>For larger or more complex programs, we quote a custom enterprise agreement.</h2>
-            <p class="lede">You still work directly with the founders. 24 hours to a live workspace.</p>
-            <div class="hero-actions">
-                <a class="btn" href="https://calendar.app.google/Ambc848f9N7fUHzFA">Book a demo with Vlad</a>
-                <a class="text-link" href="/faqs/#pricing">Pricing questions</a>
-            </div>
+            <h2>Enterprise</h2>
+            <p class="lede">For larger or more complex programs, we quote a custom agreement. You still work directly with the founders. 24 hours to a live workspace.</p>
+            <p style="margin-top:22px"><a class="text-link" href="/faqs/#pricing">Pricing questions</a></p>
         </div>
     </section>
 </main>
