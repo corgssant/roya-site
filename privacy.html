@@ -19,77 +19,39 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16.png?v=20260621">
     <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png?v=20260621">
     <link rel="manifest" href="site.webmanifest">
-    <meta name="theme-color" content="#fcfaf6">
+    <meta name="theme-color" content="#ffffff">
     <link rel="canonical" href="https://royaengine.com/privacy.html">
     <link rel="describedby" href="https://royaengine.com/llms.txt">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <style>
-        :root{
-          --background:#fcfaf6; --secondary:#f0ece5;
-          --foreground-strong:#1a1a1a; --foreground:#3a3a3a; --muted-foreground:#807a6e;
-          --primary:#1a1a1a; --primary-foreground:#ffffff;
-          --border:#e2ddd4; --border-soft:#eee9e1;
-          --ink-surface:#1a1a1a; --ink-surface-foreground:#fcfaf6; --accent:#1b3ede;
-        }
-        *{margin:0;padding:0;box-sizing:border-box;}
-        html{scroll-behavior:smooth;}
-        body{font-family:'Geist',-apple-system,sans-serif;color:var(--foreground);background:var(--background);-webkit-font-smoothing:antialiased;line-height:1.6;}
-        a{text-decoration:none;color:inherit;}
-
-        /* NAV */
-        .nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(26,26,26,0.85);backdrop-filter:blur(12px);border-bottom:1px solid rgba(255,255,255,0.08);}
-        .nav-inner{max-width:1100px;margin:0 auto;padding:0 32px;display:flex;align-items:center;height:56px;gap:36px;}
-        .nav-logo{font-family:'Geist',sans-serif;font-weight:800;font-size:1.3rem;color:var(--ink-surface-foreground);letter-spacing:-0.02em;}
-        .nav-actions{display:flex;gap:20px;align-items:center;margin-left:auto;}
-        .nav-actions a{font-size:0.88rem;font-weight:500;color:rgba(255,255,255,0.7);transition:color 0.2s;}
-        .nav-actions a:hover{color:#fff;}
-        .nav-cta{font-size:0.88rem;font-weight:600;color:var(--foreground-strong)!important;background:var(--background);padding:10px 22px;border-radius:10px;}
-        .nav-cta:hover{background:var(--secondary);}
-
-        /* LEGAL CONTENT */
-        .legal{padding:118px 0 72px;}
-        .legal-inner{max-width:760px;margin:0 auto;padding:0 32px;}
-        .legal h1{font-size:2.2rem;font-weight:800;color:var(--foreground-strong);letter-spacing:-0.02em;margin-bottom:8px;}
-        .legal .updated{font-size:0.85rem;color:var(--muted-foreground);margin-bottom:34px;}
-        .legal h2{font-size:1.12rem;font-weight:700;color:var(--foreground-strong);margin:34px 0 10px;}
-        .legal p{font-size:0.98rem;color:var(--foreground);margin-bottom:14px;}
-        .legal p strong{color:var(--foreground-strong);font-weight:600;}
-        .legal a.inline{color:var(--accent);font-weight:500;}
-        .legal a.inline:hover{border-bottom:1px solid var(--accent);}
-        .legal .intro{font-size:1.02rem;}
-        .legal address{font-style:normal;font-size:0.98rem;color:var(--foreground);line-height:1.7;}
-        .legal .note{font-size:0.84rem;color:var(--muted-foreground);border-top:1px solid var(--border-soft);margin-top:42px;padding-top:20px;}
-
-        /* FOOTER */
-        .footer{padding:40px 0;border-top:1px solid var(--border-soft);}
-        .container{max-width:1100px;margin:0 auto;padding:0 32px;}
-        .footer-inner{display:flex;justify-content:space-between;align-items:center;}
-        .footer-logo{font-family:'Geist',sans-serif;font-weight:800;font-size:1.1rem;color:var(--foreground-strong);letter-spacing:-0.02em;}
-        .footer-links{display:flex;gap:24px;}
-        .footer-links a{font-size:0.82rem;color:var(--muted-foreground);transition:color 0.2s;}
-        .footer-links a:hover{color:var(--foreground-strong);}
-        .footer-copy{font-size:0.78rem;color:var(--muted-foreground);}
-        @media(max-width:640px){.footer-inner{flex-direction:column;gap:14px;text-align:center;}.footer-links{flex-wrap:wrap;justify-content:center;}.legal h1{font-size:1.8rem;}}
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Geist:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-
-<!-- NAV -->
-<nav class="nav">
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
     <div class="nav-inner">
-        <a href="index.html" class="nav-logo">Roya</a>
-        <div class="nav-actions">
-            <a href="https://app.royaengine.com" target="_blank">Sign in</a>
-            <a href="https://calendar.app.google/cM2LckjCnoHXDM2CA" target="_blank" class="nav-cta">Book a demo</a>
+        <a class="wordmark" href="/">Roya</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-menu">Menu</button>
+        <div class="nav-panel" id="nav-menu">
+            <nav class="nav-links" aria-label="Primary">
+                <a href="/licensees/">Licensees</a>
+                <a href="/licensors/">Licensors</a>
+                <a href="/pricing/">Pricing</a>
+                <a href="/security/">Security</a>
+                <a href="/faqs/">FAQs</a>
+            </nav>
+            <div class="nav-actions">
+                <a class="nav-signin" href="https://app.royaengine.com">Sign in</a>
+                <a class="btn btn-small" href="https://calendar.app.google/Ambc848f9N7fUHzFA">Book a demo</a>
+            </div>
         </div>
     </div>
-</nav>
+</header>
 
 <!-- LEGAL -->
-<main class="legal">
+<main class="legal" id="main">
     <div class="legal-inner">
         <h1>Privacy Policy</h1>
         <p class="updated">Last updated: June 20, 2026</p>
@@ -139,22 +101,24 @@
     </div>
 </main>
 
-<!-- FOOTER -->
 <footer class="footer">
-    <div class="container">
-        <div class="footer-inner">
-            <a href="index.html" class="footer-logo">Roya</a>
-            <div class="footer-links">
-                <a href="index.html#features">Features</a>
-                <a href="index.html#how-it-works">How It Works</a>
-                <a href="privacy.html">Privacy</a>
-                <a href="terms.html">Terms</a>
-                <a href="https://calendar.app.google/cM2LckjCnoHXDM2CA" target="_blank">Contact</a>
-            </div>
-            <span class="footer-copy">&copy; 2026 Roya Engine, Inc.</span>
+    <div class="container footer-inner">
+        <div>
+            <a class="wordmark" href="/">Roya</a>
+            <p class="footer-copy">&copy; 2026 Roya Engine, Inc.</p>
         </div>
+        <nav aria-label="Footer">
+            <a href="/licensees/">Licensees</a>
+            <a href="/licensors/">Licensors</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/security/">Security</a>
+            <a href="/faqs/">FAQs</a>
+            <a href="/privacy.html">Privacy</a>
+            <a href="/terms.html">Terms</a>
+            <a href="https://www.linkedin.com/company/roya-royalty-reporting">LinkedIn</a>
+        </nav>
     </div>
 </footer>
-
+<script src="/assets/site.js" defer></script>
 </body>
 </html>

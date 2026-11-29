@@ -45,6 +45,11 @@ export function discoverHtmlPages(rootDir) {
 
 export function locFor(rel) {
   if (rel === 'index.html') return `${SITE_ORIGIN}/`;
+  if (rel.endsWith('/index.html')) {
+    const dir = rel.slice(0, -'index.html'.length);
+    const encoded = dir.split('/').filter(Boolean).map((part) => encodeURIComponent(part)).join('/');
+    return `${SITE_ORIGIN}/${encoded}/`;
+  }
   const encoded = rel.split('/').map((part) => encodeURIComponent(part)).join('/');
   return `${SITE_ORIGIN}/${encoded}`;
 }
@@ -52,6 +57,9 @@ export function locFor(rel) {
 function pageMeta(rel) {
   if (rel === 'index.html') return { changefreq: 'weekly', priority: '1.0' };
   if (rel === 'privacy.html' || rel === 'terms.html') return { changefreq: 'yearly', priority: '0.3' };
+  if (/^(licensees|licensors|pricing|security|faqs)\/index\.html$/.test(rel)) {
+    return { changefreq: 'monthly', priority: '0.8' };
+  }
   return { changefreq: 'monthly', priority: '0.5' };
 }
 
