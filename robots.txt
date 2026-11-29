@@ -3,6 +3,8 @@ Allow: /
 
 Sitemap: https://royaengine.com/sitemap.xml
 
+# Language model site guide: https://royaengine.com/llms.txt
+
 # AI crawlers
 User-agent: GPTBot
 Allow: /

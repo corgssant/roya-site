@@ -1,0 +1,23 @@
+name: Check site
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Test pages, schema, and llms.txt
+        run: npm test
+      - name: Regenerate sitemap from HTML pages
+        run: npm run build
+      - name: Sitemap is already committed
+        run: git diff --exit-code -- sitemap.xml
