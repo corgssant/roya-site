@@ -1,0 +1,8 @@
+{
+  "name": "roya-site",
+  "private": true,
+  "scripts": {
+    "build": "node scripts/generate-sitemap.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  }
+}

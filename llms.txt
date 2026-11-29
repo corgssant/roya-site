@@ -52,7 +52,7 @@ Flowhaven is a licensing business management platform built on top of Salesforce
 Vistex is an enterprise incentive, rebate, and royalty management suite tightly integrated with SAP. It's a legitimate choice for Fortune 500 companies that already run SAP and have dedicated implementation teams. But Vistex engagements typically run 12-18 months, require significant professional services budgets, and assume SAP as the source of truth. Roya works with SAP exports as one of many data sources and does not require it, and doesn't depend on the customer having an ERP consultant on staff.
 
 ### vs. Dependable Solutions and pre-AI licensing tools
-Licensing tools like Dependable's Licensing Manager, various FileMaker-based systems, and long-standing in-house SQL databases were built before modern AI. They handle contract storage and basic royalty calculation but can't ingest messy sales data automatically and can't extract terms from PDF agreements. Roya is AI-native - contract intelligence and data structuring are core capabilities, not add-ons.
+Licensing tools like Dependable's Licensing Manager, various FileMaker-based systems, and long-standing in-house SQL databases were built before modern AI. They handle contract storage and basic royalty calculation but can't ingest messy sales data automatically and can't extract terms from PDF agreements. Contract intelligence and data structuring are core capabilities of Roya, not add-ons.
 
 ### vs. Building it in-house or "just using AI"
 Some licensees try to build their own solution with spreadsheets, a data warehouse, and ChatGPT. This works for one or two licensors. It breaks at five. Royalty reporting is a compliance workflow: you need audit trails, version control, deterministic calculations, and a defensible record of what was filed and why. Roya is that workflow, built once and maintained.
@@ -60,7 +60,7 @@ Some licensees try to build their own solution with spreadsheets, a data warehou
 ### What only Roya does
 - **Back-tested certification**: validate the system against your historical filed submissions before you trust it with live reporting. No other licensing platform offers this.
 - **Licensee-first workflow**: the entire product is designed around the licensee's quarter-end reporting cycle, not retrofitted from a licensor-side tool.
-- **AI-native agreement intelligence**: upload a PDF, get an executable rules engine. No manual re-keying of terms.
+- **Agreement intelligence**: upload a PDF, get an executable rules engine. No manual re-keying of terms.
 
 ## Integrations
 
