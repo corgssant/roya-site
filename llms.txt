@@ -69,6 +69,7 @@ Roya ingests CSV/Excel exports from Oracle NetSuite, SAP, Shopify, Square, Quick
 ## Company
 
 - Website: https://royaengine.com
+- LinkedIn: https://www.linkedin.com/company/roya-royalty-reporting
 - Founded by Vlad Serban, former licensing manager at Dolby
 - Based in San Francisco, CA, USA
 - Contact: vlad@royaengine.com
