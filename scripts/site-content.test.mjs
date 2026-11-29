@@ -76,15 +76,17 @@ test('software schema names Roya Engine and has no price or offer', () => {
   assert.equal(software.creator.alternateName, 'Roya');
   assert.equal(software.creator.legalName, 'Roya Engine, Inc.');
 
+  const linkedIn = 'https://www.linkedin.com/company/roya-royalty-reporting';
   const org = blocks.find((block) => block['@type'] === 'Organization');
   assert.ok(org);
   assert.equal(org.name, 'Roya Engine');
   assert.equal(org.alternateName, 'Roya');
   assert.equal(org.legalName, 'Roya Engine, Inc.');
   assert.equal(org.url, 'https://royaengine.com');
-  if (!org.sameAs) {
-    assert.match(html, /TODO: add the Roya Engine company LinkedIn URL/);
-  }
+  assert.deepEqual(org.sameAs, [linkedIn]);
+  assert.deepEqual(software.creator.sameAs, [linkedIn]);
+  assert.doesNotMatch(html, /TODO: add the Roya Engine company LinkedIn URL/);
+  assert.ok(readFileSync(join(root, 'llms.txt'), 'utf8').includes(linkedIn));
 });
 
 test('sitemap is well-formed XML and lists every HTML page', () => {
