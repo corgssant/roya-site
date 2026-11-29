@@ -8,6 +8,7 @@ import { discoverHtmlPages, locFor, renderSitemap, sitemapEntries } from './gene
 
 test('locFor maps the home page and encodes other paths', () => {
   assert.equal(locFor('index.html'), 'https://royaengine.com/');
+  assert.equal(locFor('licensees/index.html'), 'https://royaengine.com/licensees/');
   assert.equal(locFor('privacy.html'), 'https://royaengine.com/privacy.html');
   assert.equal(locFor('guides/royalty reporting.html'), 'https://royaengine.com/guides/royalty%20reporting.html');
 });
